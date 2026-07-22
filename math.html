@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منصة هادف التعليمية - الرياضيات</title>
+    <!-- مكتبة الأيقونات Font Awesome لإظهار أيقونات السوشيال ميديا -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Segoe UI', 'Tahoma', Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+            margin: 0;
+            padding: 20px;
+            direction: rtl;
+            text-align: center;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .container {
+            max-width: 600px;
+            width: 100%;
+            background: white;
+            padding: 30px;
+            border-radius: 25px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            border: 4px solid #90caf9;
+            box-sizing: border-box;
+            margin-bottom: 20px;
+        }
+        h1 {
+            color: #1565c0;
+            margin-bottom: 20px;
+        }
+        .youtube-btn {
+            display: block;
+            background: linear-gradient(135deg, #e53935, #c62828);
+            color: white;
+            padding: 15px;
+            border-radius: 18px;
+            font-size: 18px;
+            font-weight: bold;
+            text-decoration: none;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            margin: 20px 0;
+            transition: 0.3s;
+        }
+        .youtube-btn:hover {
+            transform: scale(1.02);
+            opacity: 0.95;
+        }
+        .video-box {
+            margin-bottom: 30px;
+        }
+        h3 {
+            color: #0d47a1;
+            margin-bottom: 10px;
+        }
+        video {
+            width: 100%;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        .download-btn {
+            display: inline-block;
+            background: #1976d2;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 16px;
+            margin-top: 15px;
+            transition: 0.3s;
+        }
+        .download-btn:hover {
+            background: #0d47a1;
+        }
+        .whatsapp-contact-btn {
+            display: inline-block;
+            background: #25d366;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 15px;
+            margin-top: 10px;
+            transition: 0.3s;
+        }
+        .whatsapp-contact-btn:hover {
+            background: #1ebe5d;
+        }
+        .back-btn {
+            display: inline-block;
+            margin-top: 25px;
+            color: #555;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        footer {
+            margin-top: 10px;
+            color: #37474f;
+            font-size: 15px;
+            font-weight: bold;
+            background: rgba(255, 255, 255, 0.7);
+            padding: 12px 20px;
+            border-radius: 12px;
+        }
+        .social-icons {
+            margin-top: 8px;
+        }
+        .social-icons a {
+            color: #37474f;
+            font-size: 20px;
+            margin: 0 10px;
+            transition: 0.3s;
+            text-decoration: none;
+        }
+        .social-icons a.whatsapp:hover {
+            color: #25d366;
+        }
+        .social-icons a.instagram:hover {
+            color: #e1306c;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>📐 درس مادة الرياضيات - تطبيق هادف</h1>
+        <p style="color: #555; font-weight: bold;">📺 دروس إضافية عبر يوتيوب:</p>
+
+        <!-- زر الانتقال لرابط يوتيوب الخارجي -->
+        <a href="https://youtu.be/uO86DY5Z7jU?si=xl0Ar7bKBtVShGaZ" target="_blank" class="youtube-btn">
+            🎬 هيا بنا نتعلم معا يا أبطال
+        </a>
+
+        <hr style="border: 1px solid #e0e0e0; margin: 25px 0;">
+        <p style="color: #555; font-weight: bold;">🖥️ مكتبة الفيديوهات التعليمية الخاصة بالمنصة:</p>
+
+        <!-- الدرس الأول -->
+        <div class="video-box">
+            <h3>الدرس الأول</h3>
+            <video controls>
+                <source src="math_videos/lesson1.mp4" type="video/mp4">
+                متصفحك لا يدعم عرض الفيديو
+            </video>
+        </div>
+
+        <hr style="border: 1px solid #e0e0e0; margin: 25px 0;">
+
+        <!-- الدرس الثاني -->
+        <div class="video-box">
+            <h3>الدرس الثاني</h3>
+            <video controls>
+                <source src="math_videos/lesson2.mp4" type="video/mp4">
+                متصفحك لا يدعم عرض الفيديو
+            </video>
+        </div>
+
+        <hr style="border: 1px solid #e0e0e0; margin: 25px 0;">
+
+        <!-- الدرس الثالث -->
+        <div class="video-box">
+            <h3>الدرس الثالث</h3>
+            <video controls>
+                <source src="math_videos/lesson3.mp4" type="video/mp4">
+                متصفحك لا يدعم عرض الفيديو
+            </video>
+        </div>
+
+        <hr style="border: 1px solid #e0e0e0; margin: 25px 0;">
+
+        <!-- الدرس الرابع -->
+        <div class="video-box">
+            <h3>الدرس الرابع</h3>
+            <video controls>
+                <source src="math_videos/lesson4.mp4" type="video/mp4">
+                متصفحك لا يدعم عرض الفيديو
+            </video>
+        </div>
+
+        <hr style="border: 1px solid #e0e0e0; margin: 25px 0;">
+
+        <!-- أوراق العمل -->
+        <div>
+            <h3>أوراق العمل</h3>
+            <a href="math_worksheets/math_sheet.pdf" download class="download-btn">
+                📄 تحميل ورقة عمل الرياضيات المجانية (PDF)
+            </a>
+            
+            <p style="margin-top: 20px; color: #555; font-size: 15px; font-weight: bold;">
+                يرجى التواصل معنا على الواتس للحصول على باقي أوراق العمل والمزيد من الملخصات!
+            </p>
+            
+            <a href="https://wa.me/972567803632" target="_blank" class="whatsapp-contact-btn">
+                <i class="fab fa-whatsapp"></i> تواصل معنا عبر الواتساب
+            </a>
+        </div>
+
+        <br>
+        <a href="index.html" class="back-btn">🏠 العودة إلى صفحة الترحيب</a>
+    </div>
+
+    <footer>
+        <p>إعداد المعلمة: هديل فضل أبودية - 2026-2027 © جميع الحقوق محفوظة</p>
+        <div class="social-icons">
+            <a href="https://wa.me/972567803632" target="_blank" class="whatsapp" title="واتساب"><i class="fab fa-whatsapp"></i></a>
+            <a href="https://www.instagram.com/hadeel__fadel?igsh=d253NWtva2twdDQ4" target="_blank" class="instagram" title="انستجرام"><i class="fab fa-instagram"></i></a>
+        </div>
+    </footer>
+
+</body>
+</html>
